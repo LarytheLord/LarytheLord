@@ -1,7 +1,5 @@
 # Abid Khan
 
-> Building AI for the ones who can't build it for themselves and shipping the software around it.
-
 AI/ML & full-stack engineer. **GSoC 2026 @ NumFOCUS / scikit-bio**, where I make scientific-Python hot paths fast (Numba · Array API · GPU). Around that I build LLM tools and evaluations much of it aimed at animal advocacy with **[Open Paws](https://www.openpaws.ai)** — and I merge code into projects people actually run.
 
 I like reproducible benchmarks, honest negative results, and code that ships.
