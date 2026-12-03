@@ -1,8 +1,6 @@
 # Abid Khan
 
-Computer engineering undergraduate, graduating 2028. I work on Numba and GPU performance in scikit-bio, and I test whether LLM judges keep their verdicts when wording changes.
-
-### Google Summer of Code 2026: scikit-bio (NumFOCUS), completed
+AI/ML & full-stack engineer. **GSoC 2026 @ NumFOCUS / scikit-bio**, where I make scientific-Python hot paths fast (Numba · Array API · GPU). Around that I build LLM tools and evaluations much of it aimed at animal advocacy with **[Open Paws](https://www.openpaws.ai)** — and I merge code into projects people actually run.
 
 350-hour project with mentor Dr. Igor Sfiligoi (San Diego Supercomputer Center). I added optional Numba engines next to scikit-bio's Cython code, plus GPU kernels for PERMANOVA, Mantel and PERMDISP and Array API support so the same code runs on NumPy, CuPy, JAX and PyTorch.
 
