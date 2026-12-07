@@ -5,19 +5,11 @@ GSoC 2026 at **NumFOCUS / scikit-bio**, where I replaced Cython hot paths with N
 
 ### GSoC 2026: scikit-bio
 
-**36 merged PRs** in [scikit-bio](https://github.com/scikit-bio/scikit-bio/pulls?q=is%3Apr+author%3ALarytheLord+is%3Amerged). The main ones:
+**36 merged PRs** in [scikit-bio](https://github.com/scikit-bio/scikit-bio/pulls?q=is%3Apr+author%3ALarytheLord+is%3Amerged), mainly:
 
-| PR | What |
-|---|---|
-| [#2511](https://github.com/scikit-bio/scikit-bio/pull/2511) | Numba GPU backend for PERMANOVA and Mantel |
-| [#2597](https://github.com/scikit-bio/scikit-bio/pull/2597) | Numba GPU kernel for PERMDISP, CUDA and ROCm |
-| [#2622](https://github.com/scikit-bio/scikit-bio/pull/2622) | Prefer numba-cuda-mlir for the NVIDIA kernels |
-| [#2503](https://github.com/scikit-bio/scikit-bio/pull/2503) | Array API (GPU-resident) support for permanova and mantel |
-| [#2515](https://github.com/scikit-bio/scikit-bio/pull/2515) | Distance matrix classes fully device-resident |
-| [#2488](https://github.com/scikit-bio/scikit-bio/pull/2488) | Single-pass row-tile PERMANOVA Numba kernel |
-| [#2547](https://github.com/scikit-bio/scikit-bio/pull/2547) | Numba engine for PERMDISP |
-| [#2706](https://github.com/scikit-bio/scikit-bio/pull/2706) | Dense-panel reads in the condensed Mantel kernel |
-| [#2535](https://github.com/scikit-bio/scikit-bio/pull/2535) | Numba GPU kernels in array-API CI, with coverage |
+- **Numba GPU kernels** for PERMANOVA, Mantel and PERMDISP that run on both CUDA and ROCm ([#2511](https://github.com/scikit-bio/scikit-bio/pull/2511), [#2597](https://github.com/scikit-bio/scikit-bio/pull/2597), [#2622](https://github.com/scikit-bio/scikit-bio/pull/2622))
+- **GPU-resident distance matrices** through the Array API ([#2503](https://github.com/scikit-bio/scikit-bio/pull/2503), [#2515](https://github.com/scikit-bio/scikit-bio/pull/2515))
+- **Faster Numba CPU kernels** ([#2488](https://github.com/scikit-bio/scikit-bio/pull/2488), [#2547](https://github.com/scikit-bio/scikit-bio/pull/2547), [#2706](https://github.com/scikit-bio/scikit-bio/pull/2706))
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/LarytheLord/badge.svg)](https://hub.xerj.org/contributors/LarytheLord) My PERMDISP GPU kernel is in the XERJ Corpus Hub.
 
